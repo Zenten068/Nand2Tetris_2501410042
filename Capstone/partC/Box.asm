@@ -1,5 +1,4 @@
 (LOOP)
-    // Check keyboard
     @KBD
     D=M
     @DRAW
